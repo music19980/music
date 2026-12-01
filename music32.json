@@ -1,7 +1,7 @@
 {
   "remarks":"",
   "appID":"",
-  "promotionID":"com.tube.download.pkyqon",
+  "promotionID":"com.playtube.mlpoinjk",
   "isJMD":true,
   "popupProbability":1,
   "promotionHtml":"Fix download failure problem, optimize download speed, optimize audition speed",
@@ -9,7 +9,7 @@
   "strategyAD":2,
   "adPriority":12,
   "forcedUpdate":true,
-  "showUpdate":false,
+  "showUpdate":true,
   "VersionJMD":"1",
   "TubeEngine":1,
   "tubeDownload":false,
