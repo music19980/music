@@ -1,7 +1,7 @@
 {
   "remarks":"",
   "appID":"",
-  "promotionID":"com.music.play.pklmhui",
+  "promotionID":"com.music.downloader.acounper",
   "isJMD":false,
   "popupProbability":1,
   "promotionHtml":"Fixed playback failure issue, Fixed download failure issue",
